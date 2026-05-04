@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Memo App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>Memo App</h1>
+      <p class="subtitle">Add short notes and keep them in your browser.</p>
+
+      <form id="memo-form" class="memo-form">
+        <label for="memo-input" class="visually-hidden">Memo text</label>
+        <input
+          id="memo-input"
+          type="text"
+          placeholder="Write a memo..."
+          autocomplete="off"
+          maxlength="200"
+          required
+        />
+        <button type="submit">Add</button>
+      </form>
+
+      <ul id="memo-list" class="memo-list" aria-live="polite"></ul>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
